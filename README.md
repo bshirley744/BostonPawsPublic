@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Welcome to BostonPaws! This privacy policy explains how we collect, use, store, and protect your personal information when you use our iOS application. BostonPaws is a social networking app designed to connect dog owners at dog parks in the Boston area.
+Woof woof! Welcome to BostonPaws. This privacy policy explains how we collect, use, store, and protect your personal information when you use our iOS application. BostonPaws is a hyper-local community app designed to connect dog owners at dog parks in the Boston area.
 
 By using BostonPaws, you agree to the collection and use of information in accordance with this policy.
 
